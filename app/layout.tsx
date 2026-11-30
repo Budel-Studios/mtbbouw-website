@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Montserrat } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { site } from "@/lib/site";
 import { SiteHeader } from "@/components/site-header";
@@ -12,13 +12,19 @@ import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 
 /**
- * Merklettertype: Montserrat voor koppen, buttons, navigatie en labels.
- * Bodytekst valt terug op Arial (systeemfont) — zie globals.css.
+ * Merklettertype: Chakra Petch (technical sans, sluit aan op het woordmerk)
+ * voor koppen, buttons, navigatie en labels. Lokaal gehost in app/fonts, dus
+ * geen verzoek naar Google bij een bezoek. Bodytekst valt terug op Arial
+ * (systeemfont) — zie globals.css.
  */
-const montserrat = Montserrat({
-  variable: "--font-montserrat",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
+const chakraPetch = localFont({
+  variable: "--font-chakra-petch",
+  src: [
+    { path: "./fonts/chakra-petch-latin-400-normal.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/chakra-petch-latin-500-normal.woff2", weight: "500", style: "normal" },
+    { path: "./fonts/chakra-petch-latin-600-normal.woff2", weight: "600", style: "normal" },
+    { path: "./fonts/chakra-petch-latin-700-normal.woff2", weight: "700", style: "normal" },
+  ],
   display: "swap",
 });
 
@@ -54,7 +60,7 @@ export default async function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="nl" className={`${montserrat.variable} h-full antialiased`}>
+    <html lang="nl" className={`${chakraPetch.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col">
         <OrganizationJsonLd />
         <ContactDrawerProvider>

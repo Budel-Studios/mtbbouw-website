@@ -27,10 +27,10 @@
   --color-danger: #d02f2f; /* foutmeldingen in formulieren */
 
   /* ---- Typografie ----
-   * Montserrat = merkfont (koppen, navigatie). Arial = bodytekst.
+   * Chakra Petch = merkfont (koppen, navigatie). Arial = bodytekst.
    * Mono = kleine technische labels (eyebrows, meta, nummering). */
   --font-sans: Arial, Helvetica, sans-serif;
-  --font-display: var(--font-montserrat), "Montserrat", Arial, sans-serif;
+  --font-display: var(--font-chakra-petch), "Chakra Petch", Arial, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 
   /* ---- Radius ---- (site is bewust hoekig) */
@@ -79,14 +79,14 @@
     color: var(--color-paper);
   }
 
-  /* Koppen in het merkfont Montserrat — rustig gewicht, strak gespatieerd */
+  /* Koppen in het merkfont Chakra Petch — rustig gewicht, strak gespatieerd */
   h1,
   h2,
   h3,
   h4 {
     font-family: var(--font-display);
     font-weight: 600;
-    letter-spacing: -0.025em;
+    letter-spacing: -0.015em;
   }
 
   /* Citaten & testimonials altijd schuingedrukt */
@@ -161,7 +161,7 @@
   font-variant-numeric: tabular-nums;
 }
 
-/* Hoofdmenu en headerknoppen: Montserrat, rustig en goed leesbaar */
+/* Hoofdmenu en headerknoppen: Chakra Petch, rustig en goed leesbaar */
 @utility label-nav {
   font-family: var(--font-display);
   font-size: 0.9375rem;
@@ -174,7 +174,7 @@
 @utility display {
   font-family: var(--font-display);
   font-weight: 500;
-  letter-spacing: -0.035em;
+  letter-spacing: -0.025em;
   line-height: 0.98;
 }
 

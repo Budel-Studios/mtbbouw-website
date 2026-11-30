@@ -24,7 +24,7 @@ const C = {
   white: "#ffffff",
 } as const;
 
-const DISPLAY = "'Montserrat',Arial,Helvetica,sans-serif";
+const DISPLAY = "'Chakra Petch',Arial,Helvetica,sans-serif";
 const BODY = "Arial,Helvetica,sans-serif";
 /**
  * Absolute URL: mailclients hebben niets aan een relatief pad. Lokaal wijst
