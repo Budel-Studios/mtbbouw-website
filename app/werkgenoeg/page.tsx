@@ -31,9 +31,9 @@ import { openJobs, visibleJobs } from "@/lib/jobs";
 import { getAsset } from "@/lib/assets";
 
 export const metadata: Metadata = {
-  title: { absolute: "Werken bij MTB Bouw — vacature timmerman & BBL Twente" },
+  title: { absolute: "Werken bij MTB Bouw — vacatures timmerman, voorman & BBL Twente" },
   description:
-    "Vacature timmerman en BBL-leerling in Enschede en Twente. Klein hecht team, cao-loon, eigen Makita-gereedschap en ruimte om door te groeien.",
+    "Vacatures timmerman, meewerkend voorman en BBL-leerling in Enschede en Twente. Klein hecht team, cao-loon, eigen Makita-gereedschap en doorgroeien.",
   alternates: { canonical: "/werkgenoeg" },
   openGraph: {
     type: "website",

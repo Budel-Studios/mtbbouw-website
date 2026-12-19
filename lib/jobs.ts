@@ -80,6 +80,46 @@ export const jobs: Job[] = [
     salaryMax: 4500,
   },
   {
+    slug: "meewerkend-voorman",
+    title: "Meewerkend Voorman",
+    seoDescription:
+      "Vacature meewerkend voorman bij MTB Bouw in Enschede. Je stuurt een klein team op de bouwplaats en werkt zelf mee aan verbouw en uitbouw in heel Twente.",
+    intro:
+      "Jij bent het aanspreekpunt op de bouwplaats en staat zelf ook met je handen in het werk. Je verdeelt het werk in een klein team, houdt planning en kwaliteit in de gaten en bent het eerste gezicht voor de klant.",
+    tasks: [
+      "Leidinggeven op de bouwplaats",
+      "Meewerken in het timmerwerk",
+      "Dagplanning en werkverdeling",
+      "Contact met klant en kantoor",
+      "Kwaliteit en oplevering",
+      "Veilig werken op de bouwplaats",
+      "Begeleiden van leerlingen",
+      "Verbouw, aanbouw en uitbouw",
+    ],
+    profile: [
+      "zelf allround meewerkt",
+      "overzicht houdt",
+      "duidelijk communiceert",
+      "verantwoordelijkheid neemt",
+      "anderen graag iets leert",
+    ],
+    extra: [
+      "Je hebt ervaring als allround timmerman. Ervaring als voorman is mooi meegenomen.",
+      "Een rijbewijs is wenselijk, maar we denken graag mee.",
+    ],
+    benefits: [
+      "CAO Bouw",
+      "Vast contract mogelijk",
+      "Vierdaagse werkweek mogelijk",
+      "Eigen gereedschap",
+      "Opleidingen",
+      "Doorgroeien naar projectleider",
+    ],
+    status: "open",
+    datePosted: "2026-12-19",
+    employmentType: "FULL_TIME",
+  },
+  {
     slug: "bbl-leerling",
     title: "BBL Leerling",
     seoDescription:
