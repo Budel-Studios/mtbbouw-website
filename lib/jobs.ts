@@ -83,9 +83,9 @@ export const jobs: Job[] = [
     slug: "meewerkend-voorman",
     title: "Meewerkend Voorman",
     seoDescription:
-      "Vacature meewerkend voorman in Enschede: projecten van A tot Z met een jong team. €4.000 – €5.000 bruto per maand plus tot €4.500 aan projectbonussen.",
+      "Vacature meewerkend voorman in Enschede: kantoren, villa's en horeca van A tot Z. €4.000 – €5.000 bruto per maand plus tot €4.500 aan projectbonussen.",
     intro:
-      "Jij pakt projecten in Enschede en omgeving op van A tot Z, of je groeit daar bij ons in. Samen met een super leuk, jong team zet je verbouwingen en uitbouwen neer, en je staat zelf ook met je handen in het werk. Jouw projecten zijn jouw bonus: zo belonen we jouw eigenaarschap. Altijd.",
+      "Jij pakt projecten in Enschede en omgeving op van A tot Z, of je groeit daar bij ons in. Alles komt voorbij: kantoorpanden afbouwen, complexe villarenovaties en horeca afbouwen. Dat doe je samen met een super leuk, jong team, en je staat zelf ook met je handen in het werk. Jouw projecten zijn jouw bonus: zo belonen we jouw eigenaarschap. Altijd.",
     tasks: [
       "Projecten van A tot Z",
       "Zelf meebouwen",
@@ -94,7 +94,9 @@ export const jobs: Job[] = [
       "Contact met de klant",
       "Strak opleveren",
       "Leerlingen wegwijs maken",
-      "Verbouw, aanbouw en uitbouw",
+      "Kantoorpanden afbouwen",
+      "Complexe villarenovaties",
+      "Horeca afbouwen",
     ],
     profile: [
       "zelf graag meebouwt",
