@@ -80,6 +80,52 @@ export const jobs: Job[] = [
     salaryMax: 4500,
   },
   {
+    slug: "meewerkend-voorman",
+    title: "Meewerkend Voorman",
+    seoDescription:
+      "Vacature meewerkend voorman in Enschede: kantoren, villa's en horeca van A tot Z. €4.000 – €5.000 bruto per maand plus tot €4.500 aan projectbonussen.",
+    intro:
+      "Jij pakt projecten in Enschede en omgeving op van A tot Z, of je groeit daar bij ons in. Alles komt voorbij: kantoorpanden afbouwen, complexe villarenovaties en horeca afbouwen. Dat doe je samen met een super leuk, jong team, en je staat zelf ook met je handen in het werk. Jouw projecten zijn jouw bonus: zo belonen we jouw eigenaarschap. Altijd.",
+    tasks: [
+      "Projecten van A tot Z",
+      "Zelf meebouwen",
+      "Het team aansturen",
+      "Planning van de dag",
+      "Contact met de klant",
+      "Strak opleveren",
+      "Leerlingen wegwijs maken",
+      "Kantoorpanden afbouwen",
+      "Complexe villarenovaties",
+      "Horeca afbouwen",
+    ],
+    profile: [
+      "zelf graag meebouwt",
+      "overzicht houdt",
+      "eigenaarschap pakt",
+      "duidelijk communiceert",
+      "anderen graag iets leert",
+    ],
+    extra: [
+      "Al voorman geweest? Mooi. Wil je het nog leren? Ook goed, als je als allround timmerman stevig in je schoenen staat.",
+      "Je werkt vooral in Enschede en verder in Twente. Een rijbewijs is handig, maar we denken graag mee.",
+    ],
+    benefits: [
+      "Salaris €4.000 – €5.000 bruto per maand",
+      "Tot €4.500 aan projectbonussen",
+      "CAO Bouw",
+      "Vast contract mogelijk",
+      "Vierdaagse werkweek mogelijk",
+      "Eigen gereedschap",
+      "Opleidingen",
+      "Doorgroeien naar projectleider",
+    ],
+    status: "open",
+    datePosted: "2026-12-19",
+    employmentType: "FULL_TIME",
+    salaryMin: 4000,
+    salaryMax: 5000,
+  },
+  {
     slug: "bbl-leerling",
     title: "BBL Leerling",
     seoDescription:
