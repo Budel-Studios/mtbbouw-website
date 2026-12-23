@@ -3,6 +3,7 @@ import localFont from "next/font/local";
 import "./globals.css";
 import { site } from "@/lib/site";
 import { SiteHeader } from "@/components/site-header";
+import { NoticeBar } from "@/components/notice-bar";
 import { SiteFooter } from "@/components/site-footer";
 import { OrganizationJsonLd } from "@/components/json-ld";
 import { ContactDrawerProvider } from "@/components/contact-drawer";
@@ -65,6 +66,7 @@ export default async function RootLayout({
         <OrganizationJsonLd />
         <ContactDrawerProvider>
           <SiteHeader />
+          <NoticeBar />
           <main className="flex-1">{children}</main>
           <SiteFooter />
         </ContactDrawerProvider>
