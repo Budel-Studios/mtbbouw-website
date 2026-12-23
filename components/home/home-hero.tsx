@@ -4,6 +4,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { ContactDrawerButton } from "@/components/contact-drawer";
+import { SantaHat } from "@/components/home/santa-hat";
 
 /**
  * Grote ingekaderde hero (Lovable-ontwerp): foto of geluidloze video-loop als
@@ -84,7 +85,8 @@ export function HomeHero({
               MTB Bouw, aannemer in Enschede en Twente
               <span className="sr-only"> — </span>
             </span>
-            <span className="display mt-6 block max-w-[14ch] text-[3.4rem] sm:text-7xl md:text-8xl lg:text-[8.5rem]">
+            <span className="display relative mt-6 block max-w-[14ch] text-[3.4rem] sm:text-7xl md:text-8xl lg:text-[8.5rem]">
+              <SantaHat />
               Bouwen doen we samen.
             </span>
           </h1>

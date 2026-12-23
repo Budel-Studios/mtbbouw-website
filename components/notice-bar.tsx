@@ -1,19 +1,13 @@
 "use client";
 
-import { useSyncExternalStore } from "react";
 import { notice } from "@/lib/notice";
-
-const subscribe = () => () => {};
-const isActive = () => Date.now() < Date.parse(notice.until);
+import { useVisibleUntil } from "@/lib/use-visible-until";
 
 /**
- * Tijdelijke melding onder het hoofdmenu, op elke pagina. De pagina's zijn
- * statisch, dus de einddatum wordt in de browser gecontroleerd: na
- * `notice.until` verdwijnt de balk zonder nieuwe deploy.
+ * Tijdelijke melding onder het hoofdmenu, op elke pagina, tot `notice.until`.
  */
 export function NoticeBar() {
-  const active = useSyncExternalStore(subscribe, isActive, () => true);
-  if (!active) return null;
+  if (!useVisibleUntil(notice.until)) return null;
 
   return (
     <aside aria-label="Mededeling" className="bg-navy text-white">
