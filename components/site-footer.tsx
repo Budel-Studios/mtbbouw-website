@@ -201,6 +201,17 @@ export function SiteFooter() {
               />
               <span className="text-white">tien98</span>
             </a>
+            <a
+              href="https://budelstudios.com"
+              target="_blank"
+              rel="noopener"
+              className="inline-flex items-center gap-1.5 whitespace-nowrap transition-colors hover:text-white"
+            >
+              <span className="hidden text-white/30 lg:inline" aria-hidden="true">
+                |
+              </span>
+              Website door <span className="text-white">Budel Studios</span>
+            </a>
           </div>
         </div>
       </div>
