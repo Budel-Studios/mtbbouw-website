@@ -4,6 +4,7 @@ import Link from "next/link";
 import { portfolio } from "#site/content";
 import { ServiceJsonLd, FaqJsonLd } from "@/components/json-ld";
 import { CityMapHero } from "@/components/twente-map/city-map-hero";
+import { CityServices } from "@/components/sections/city-services";
 import { SplitSection } from "@/components/sections/split-section";
 import { RelatedContent } from "@/components/sections/related-content";
 import { FaqAccordion } from "@/components/sections/faq-accordion";
@@ -76,6 +77,45 @@ export default function AannemerTwentePage() {
           We zijn een klein bouwbedrijf uit Enschede en werken het liefst dicht bij huis. Kies je plaats op de kaart voor projecten en vragen uit jouw buurt.
         </p>
       </CityMapHero>
+
+      {/* DIENSTEN IN TWENTE */}
+      <CityServices
+        eyebrow="Wat we in Twente doen"
+        title="Verbouwen, uitbouwen en verduurzamen"
+        intro="Eén vast team uit Enschede voor het hele traject, van de eerste schets tot de oplevering."
+        items={[
+          {
+            href: "/verbouwing",
+            label: "Renovatie & verbouw",
+            text: "Van tuindorpwoning tot boerderij: verbouwen met behoud van het karakter van je huis.",
+          },
+          {
+            href: "/aanbouw-uitbouw",
+            label: "Aanbouw & uitbouw",
+            text: "Meer leefruimte beneden, gemetseld of in houtskeletbouw.",
+          },
+          {
+            href: "/kozijnen",
+            label: "Kozijnen",
+            text: "Hout, kunststof of aluminium via ons eigen label De Kozijnstudio.",
+          },
+          {
+            href: "/verduurzamen",
+            label: "Verduurzamen",
+            text: "Dak, vloer en gevel isoleren, slim gecombineerd met je verbouwing.",
+          },
+          {
+            href: "/prefab",
+            label: "Prefab & houtskeletbouw",
+            text: "Vooraf gemaakt en snel geplaatst, met minder bouwverkeer in de straat.",
+          },
+          {
+            href: "/zakelijk",
+            label: "Zakelijk verbouwen",
+            text: "Horeca, kantoren en bedrijfspanden, met één aanspreekpunt.",
+          },
+        ]}
+      />
 
       {/* WERKGEBIED */}
       <section className="bg-paper">
