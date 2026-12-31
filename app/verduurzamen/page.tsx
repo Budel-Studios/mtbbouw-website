@@ -192,7 +192,7 @@ export default function VerduurzamenPage() {
         title="Verbouwen én verduurzamen?"
         text="We rekenen eerlijk voor wat combineren je scheelt — inclusief subsidiecheck."
         cta={{ label: "Ontvang offerte", drawer: true }}
-        secondary={{ label: "Bel 053 206 50 71", href: "tel:+31532065071" }}
+        secondary={{ label: "Bel 053 303 01 77", href: "tel:+31533030177" }}
       />
     </>
   );

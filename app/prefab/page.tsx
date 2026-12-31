@@ -181,7 +181,7 @@ export default function PrefabPage() {
         title="Benieuwd of prefab bij jouw project past?"
         text="We rekenen traditioneel en prefab eerlijk voor je door — inclusief bouwtijd."
         cta={{ label: "Ontvang offerte", drawer: true }}
-        secondary={{ label: "Bel 053 206 50 71", href: "tel:+31532065071" }}
+        secondary={{ label: "Bel 053 303 01 77", href: "tel:+31533030177" }}
       />
     </>
   );

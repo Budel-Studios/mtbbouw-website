@@ -83,7 +83,7 @@ export default function GratisBrochurePage() {
         title="Een intake zegt meer dan duizend brochures"
         text="Plan een vrijblijvende kennismaking — dan bespreken we jouw plan meteen concreet."
         cta={{ label: "Ontvang offerte", drawer: true }}
-        secondary={{ label: "Bel 053 206 50 71", href: "tel:+31532065071" }}
+        secondary={{ label: "Bel 053 303 01 77", href: "tel:+31533030177" }}
       />
     </>
   );

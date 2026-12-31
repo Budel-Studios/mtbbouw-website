@@ -99,7 +99,7 @@ export default function BouwmethodesPage() {
         title="Welke bouwmethode past bij jouw project?"
         text="Plan een vrijblijvend gesprek — we denken mee over de slimste aanpak."
         cta={{ label: "Ontvang offerte", drawer: true }}
-        secondary={{ label: "Bel 053 206 50 71", href: "tel:+31532065071" }}
+        secondary={{ label: "Bel 053 303 01 77", href: "tel:+31533030177" }}
       />
     </>
   );

@@ -140,7 +140,7 @@ export default function NieuwbouwPage() {
         title="Bouwplannen? Laten we kennismaken."
         text="Vertel ons over je kavel en je wensen — wij vertellen eerlijk wat er kan."
         cta={{ label: "Ontvang offerte", drawer: true }}
-        secondary={{ label: "Bel 053 206 50 71", href: "tel:+31532065071" }}
+        secondary={{ label: "Bel 053 303 01 77", href: "tel:+31533030177" }}
       />
     </>
   );

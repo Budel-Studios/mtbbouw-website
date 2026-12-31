@@ -389,7 +389,7 @@ export default async function ProjectPage({
         title="Benieuwd wat wij voor jouw woning of bedrijfspand kunnen betekenen?"
         text="Vertel ons over je plannen — we denken graag mee en zijn duidelijk over prijs en planning."
         cta={{ label: "Plan een intake", drawer: true }}
-        secondary={{ label: "053 206 50 71", href: "tel:+31532065071" }}
+        secondary={{ label: "053 303 01 77", href: "tel:+31533030177" }}
       />
 
       {/* Meer projecten */}

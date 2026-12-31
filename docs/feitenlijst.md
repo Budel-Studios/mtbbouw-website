@@ -26,7 +26,7 @@ Besluiten van Robbert op 1 november 2026 zijn verwerkt. Wat nog open staat, staa
 | Prijzen per m² voor panden | Kantoor, bedrijfspand, horeca, winkel, hal, metal stud-wanden, systeemplafonds (FAQ, afbouwpagina's, artikelen) | Besluit Robbert: geen m²-prijzen voor panden, ook niet voor onderdelen | Verwijderd | Alle m²-prijzen voor panden en onderdelen weg. Het artikel "Wat kost een kantoorverbouwing per m² in 2026?" is offline gehaald; de URL verwijst door (301) naar /afbouwstudio/kantoor-verbouwen | – |
 | Prijzen woningen | Aanbouw, nieuwbouwwoning, renovatie per m² | Eigen indicaties | Ongewijzigd | – | – |
 | Adres | Heersenkampweg 5 (site) · Herikebrink 37 (enkele externe vermeldingen) | Besluit Robbert: Heersenkampweg 5 | Bevestigd | Site klopt. Externe profielen nog aanpassen (buiten deze opdracht) | Robbert |
-| Telefoon, WhatsApp, e-mail, openingstijden | 053 206 50 71 · +31 6 42997018 · info@mtbbouw.com · ma–vr 08:00–17:00 | `lib/site.ts` | Consistent | – | – |
+| Telefoon, WhatsApp, e-mail, openingstijden | 053 303 01 77 · +31 6 42997018 · info@mtbbouw.com · ma–vr 08:00–17:00 | `lib/site.ts` | Consistent | – | – |
 | KvK en erkenning | KvK 42148321 · SBB ID 100812726 | `lib/site.ts` | Bevestigd (KvK) · SBB controleren in het SBB-register | – | Robbert |
 | Mijn Blauwdruk | Gepresenteerd als beschikbare klantomgeving | Nog niet live | Bevestigd | Blauwdruk is onze interne app; Mijn Blauwdruk komt binnenkort | – |
 | PandScan / inventarisatie-app | "onze PandScan-app", "inventarisatie-app" | Besluit Robbert: bestaat niet | Verwijderd | Nu "we leggen het pand op locatie nauwkeurig vast" | – |

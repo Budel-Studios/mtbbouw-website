@@ -61,4 +61,4 @@ Het zou niet ons verhaal zijn als we onszelf hier niet een klein beetje verkocht
 
 Twijfel je over een offerte die je hebt liggen, van ons of van een ander? Bel of app gerust. We kijken graag even mee.
 
-[053 206 50 71](tel:+31532065071) · [info@mtbbouw.com](mailto:info@mtbbouw.com) · Heersenkampweg 5, Enschede
+[053 303 01 77](tel:+31533030177) · [info@mtbbouw.com](mailto:info@mtbbouw.com) · Heersenkampweg 5, Enschede
