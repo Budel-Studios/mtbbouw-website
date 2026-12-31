@@ -43,8 +43,8 @@ const assets = {
 
 const settings = {
   company_name: "MTB Bouw B.V.",
-  phone: "053 206 50 71",
-  phone_link: "+31532065071",
+  phone: "053 303 01 77",
+  phone_link: "+31533030177",
   email: "info@mtbbouw.com",
   address: "Heersenkampweg 5, Enschede",
   whatsapp: "31642997018",

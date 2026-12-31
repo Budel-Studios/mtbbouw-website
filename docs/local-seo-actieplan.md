@@ -8,7 +8,7 @@
 MTB Bouw B.V.
 Heersenkampweg 5
 7546 PG Enschede
-053 206 50 71
+053 303 01 77
 info@mtbbouw.com
 https://mtbbouw.com
 ```
@@ -74,7 +74,7 @@ Met exact dezelfde NAP-gegevens, in deze volgorde:
 
 ## 6. NAP-audit 2 oktober 2026
 
-**Juiste gegevens volgens het KvK-handelsregister:** MTB Bouw B.V. · KvK **42148321** · vestigingsnummer 000066533465 · Heersenkampweg 5, 7546 PG Enschede. Telefoon 053 206 50 71, info@mtbbouw.com, https://mtbbouw.com.
+**Juiste gegevens volgens het KvK-handelsregister:** MTB Bouw B.V. · KvK **42148321** · vestigingsnummer 000066533465 · Heersenkampweg 5, 7546 PG Enschede. Telefoon 053 303 01 77, info@mtbbouw.com, https://mtbbouw.com.
 
 KvK **60942037** is de oude eenmanszaak (handelsnamen "MTB Bouw" en "Ledubs carpentry", vestigingsnummer 000030090156, Herikebrink 37). Die staat niet meer tussen de ingeschreven bedrijven. Gidsen die dit nummer tonen, hebben oude data overgenomen.
 

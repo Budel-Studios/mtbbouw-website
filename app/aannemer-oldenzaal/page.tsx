@@ -202,7 +202,7 @@ export default function AannemerOldenzaalPage() {
         title="Verbouwplannen in Oldenzaal?"
         text="Mathijs of Robbert komt langs, denkt mee en je ontvangt een gespecificeerde offerte."
         cta={{ label: "Ontvang offerte", drawer: true }}
-        secondary={{ label: "Bel 053 206 50 71", href: "tel:+31532065071" }}
+        secondary={{ label: "Bel 053 303 01 77", href: "tel:+31533030177" }}
       />
     </>
   );

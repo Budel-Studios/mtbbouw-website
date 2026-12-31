@@ -103,7 +103,7 @@ export const renovatieData: ServiceData = {
     subtitle:
       "Plan een vrijblijvende intake. We komen langs, leggen alles vast met onze app en sturen daarna een gespecificeerde offerte.",
     primaryCta: { label: "Plan intake", href: "/contact" },
-    secondaryCta: { label: "Bel direct: 053 206 50 71", href: "tel:+31532065071" },
+    secondaryCta: { label: "Bel direct: 053 303 01 77", href: "tel:+31533030177" },
     note: "Of mail naar info@mtbbouw.com — we reageren binnen één werkdag.",
   },
   projects: {

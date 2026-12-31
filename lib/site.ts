@@ -12,8 +12,8 @@ export const site = {
   description:
     "MTB Bouw is de aannemer uit Enschede achter vier expertises: Wonen & Verbouwen, Zakelijk, Kozijnen en Prefab Bouwen. Eén team, één aanspreekpunt in heel Twente.",
   locale: "nl_NL",
-  telephone: "053 206 50 71",
-  telephoneHref: "+31532065071",
+  telephone: "053 303 01 77",
+  telephoneHref: "+31533030177",
   whatsapp: "+31642997018",
   email: "info@mtbbouw.com",
   address: {

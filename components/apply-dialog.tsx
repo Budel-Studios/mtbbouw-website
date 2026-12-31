@@ -155,7 +155,7 @@ function ApplyPanel({ job, onClose }: { job?: string; onClose: () => void }) {
             </div>
             {status === "error" && (
               <p className="field-error" role="alert">
-                Versturen mislukt. Probeer het later opnieuw, mail naar info@mtbbouw.com of bel 053 206 50 71.
+                Versturen mislukt. Probeer het later opnieuw, mail naar info@mtbbouw.com of bel 053 303 01 77.
               </p>
             )}
             <button type="submit" disabled={status === "sending"} className={`${base} ${tones.primary} w-full disabled:opacity-60`}>

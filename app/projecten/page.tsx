@@ -68,7 +68,7 @@ export default function ProjectenPage() {
         title="Benieuwd wat we voor jou kunnen betekenen?"
         text="Vertel kort wat je van plan bent — we denken vrijblijvend mee en komen graag bij je langs voor een intake op locatie."
         cta={{ label: "Plan een intake", drawer: true }}
-        secondary={{ label: "053 206 50 71", href: "tel:+31532065071" }}
+        secondary={{ label: "053 303 01 77", href: "tel:+31533030177" }}
         align="center"
       />
     </>

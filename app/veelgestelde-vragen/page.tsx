@@ -63,7 +63,7 @@ export default function FaqPage() {
         title="Stel hem gewoon — we antwoorden snel"
         text="Bel, app of mail ons. Of plan direct een vrijblijvende intake."
         cta={{ label: "Neem contact op", href: "/contact" }}
-        secondary={{ label: "Bel 053 206 50 71", href: "tel:+31532065071" }}
+        secondary={{ label: "Bel 053 303 01 77", href: "tel:+31533030177" }}
       />
     </>
   );

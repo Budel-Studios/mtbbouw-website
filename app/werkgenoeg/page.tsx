@@ -322,7 +322,7 @@ export default async function WerkGenoegPage() {
         title="Kom gewoon eens kennismaken."
         text="Geen lange motivatiebrief. Geen ingewikkelde procedure. Bel ons, app ons, of kom een kop koffie drinken."
         cta={{ node: <ApplyButton /> }}
-        secondary={{ label: "Bel 053 206 50 71", href: "tel:+31532065071" }}
+        secondary={{ label: "Bel 053 303 01 77", href: "tel:+31533030177" }}
       />
     </>
   );
